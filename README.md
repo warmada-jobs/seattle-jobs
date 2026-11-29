@@ -1,16 +1,16 @@
 # Seattle Jobs
 
-Open roles in Seattle: 67 roles at 34 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=seattle).** Last updated 2026-11-28.
+Open roles in Seattle: 66 roles at 34 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=seattle).** Last updated 2026-11-29.
 
-All 67 are listed below. Browse the newest on [warmada.com/jobs/seattle](https://warmada.com/jobs/seattle?utm_source=github&utm_medium=list&utm_campaign=seattle).
+All 66 are listed below. Browse the newest on [warmada.com/jobs/seattle](https://warmada.com/jobs/seattle?utm_source=github&utm_medium=list&utm_campaign=seattle).
 
-**By role:** Software Engineering (22) · Data (1) · Product Management (3) · Design (3) · Marketing (4) · Sales (6) · Customer Success (3) · Operations (1) · Finance (4) · HR & Recruiting (1) · Legal & Compliance (1) · Other (18)
+**By role:** Software Engineering (21) · Data (1) · Product Management (3) · Design (3) · Marketing (4) · Sales (6) · Customer Success (3) · Operations (1) · Finance (4) · HR & Recruiting (1) · Legal & Compliance (1) · Other (18)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Seattle. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (22)
+## Software Engineering (21)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Pinterest](https://warmada.com/companies/pinterest?utm_source=github&utm_medium=list&utm_campaign=seattle) | Staff Software Engineer, Product Infrastructure | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US | Nov 16 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8336944) · [Find the hiring manager](https://warmada.com/job/pinterest-staff-software-engineer-product-infrastructure-10e204d5-ae18-4491-b61c-28d71e522f57?utm_source=github&utm_medium=list&utm_campaign=seattle) |
 | [Metropolis](https://warmada.com/companies/metropolis?utm_source=github&utm_medium=list&utm_campaign=seattle) | Staff Machine Learning Engineer, Growth | Seattle, Washington, United States | Nov 16 | [Apply](https://job-boards.greenhouse.io/metropolis/jobs/8197897003) · [Find the hiring manager](https://warmada.com/job/metropolis-staff-machine-learning-engineer-growth-12a8efc3-b45b-4240-bb5f-dea14ff764e4?utm_source=github&utm_medium=list&utm_campaign=seattle) |
 | [Stripe](https://warmada.com/companies/stripe?utm_source=github&utm_medium=list&utm_campaign=seattle) | Engineering Manager, Collaboration Engineering | Seattle | Nov 16 | [Apply](https://stripe.com/jobs/search?gh_jid=8393107) · [Find the hiring manager](https://warmada.com/job/stripe-engineering-manager-collaboration-engineering-e724e21e-5f55-41a8-9c2d-651653898ddd?utm_source=github&utm_medium=list&utm_campaign=seattle) |
-| [Anthropic](https://warmada.com/companies/anthropic?utm_source=github&utm_medium=list&utm_campaign=seattle) | Engineering Manager, Billing Platform | San Francisco, CA \| New York City, NY \| Seattle, WA | Nov 14 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5469291008) · [Find the hiring manager](https://warmada.com/job/anthropic-engineering-manager-billing-platform-ad7ce571-cdf6-4262-804d-b4a03a80c6b4?utm_source=github&utm_medium=list&utm_campaign=seattle) |
 
 ## Data (1)
 
